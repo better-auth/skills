@@ -76,6 +76,8 @@ CLI looks for `auth.ts` in: `./`, `./lib`, `./utils`, or under `./src`. Use `--c
 
 **ORM adapters:** Import from `better-auth/adapters/drizzle`, `better-auth/adapters/prisma`, `better-auth/adapters/mongodb`.
 
+**Community adapters:** For other databases, check the [community adapters](https://www.better-auth.com/docs/adapters/community-adapters) list before writing a custom adapter (for example, Firestore: `better-auth-firestore`).
+
 **Drizzle provider values:** `"pg"` (PostgreSQL), `"mysql"` (MySQL), `"sqlite"` (SQLite). Must match the driver used.
 
 **Critical:** Better Auth uses adapter model names, NOT underlying table names. If Prisma model is `User` mapping to table `users`, use `modelName: "user"` (Prisma reference), not `"users"`.
@@ -149,6 +151,8 @@ import { twoFactor } from "better-auth/plugins/two-factor"
 NOT `from "better-auth/plugins"`.
 
 **Popular plugins:** `twoFactor`, `organization`, `passkey`, `magicLink`, `emailOtp`, `username`, `phoneNumber`, `admin`, `apiKey`, `bearer`, `jwt`, `multiSession`, `sso`, `oauthProvider`, `oidcProvider`, `openAPI`, `genericOAuth`.
+
+**Community plugins:** For providers the core plugins don't cover, check the [community plugins](https://www.better-auth.com/docs/plugins/community-plugins) list (for example, Firebase Authentication phone, Google and email/password sign-in: `better-auth-firebase-auth`).
 
 Client plugins go in `createAuthClient({ plugins: [...] })`.
 
