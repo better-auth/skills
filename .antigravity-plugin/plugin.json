@@ -1,0 +1,9 @@
+{
+  "name": "better-auth",
+  "version": "1.0.0",
+  "description": "Build and secure authentication flows with Better Auth in JavaScript and TypeScript.",
+  "skills": [
+    "./better-auth/",
+    "./security/"
+  ]
+}
