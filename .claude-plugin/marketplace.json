@@ -16,7 +16,7 @@
       "strict": false,
       "skills": [
         "./better-auth/create-auth",
-        "./better-auth/best-practices"
+        "./better-auth/better-auth-best-practices"
       ]
     }
   ]
